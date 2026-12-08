@@ -1,4 +1,4 @@
-<div class="simple-publications">
+<div class="simple-publications" id="publications">
   <div class="publications-heading">
     <h1>Publications</h1>
     <a href="https://scholar.google.com/citations?user=b58f2XIAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
@@ -7,6 +7,12 @@
   <p class="publication-note">For the most current list and citation counts, please see my Google Scholar profile.<br><sup>*</sup> Equal contribution.</p>
 
   <h2>2026</h2>
+
+  <article class="publication-entry">
+    <a class="publication-title" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b58f2XIAAAAJ&citation_for_view=b58f2XIAAAAJ:Tyk-4Ss8FVUC" target="_blank" rel="noopener">BubbleSplat: Forget Swollen LODs with Low-Redundancy, Inflation-Driven 3D Gaussian Streaming</a>
+    <div>Z. Liang, B. Li, <strong>Z. Cao</strong>, D. Zhang, W. Sun, Z. Gong, F. Wang</div>
+    <div class="publication-venue">Proceedings of the 34th ACM International Conference on Multimedia (MM), 2026</div>
+  </article>
 
   <article class="publication-entry">
     <a class="publication-title" href="https://www.usenix.org/conference/nsdi26/presentation/gong" target="_blank" rel="noopener">Morphe: High-Fidelity Generative Video Streaming with Vision Foundation Model</a>

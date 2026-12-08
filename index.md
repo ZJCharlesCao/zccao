@@ -30,3 +30,12 @@ My research lies at the intersection of **mobile computing**, **artificial intel
 
 {% include_relative _includes/news-simple.md %}
 
+<div class="home-publications">
+{% include_relative _includes/publications-simple.md %}
+</div>
+
+<style>
+  .home-publications { margin-top: 60px; }
+  .home-publications .publications-heading h1 { font-size: 1.5em; }
+</style>
+
