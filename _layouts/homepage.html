@@ -206,9 +206,10 @@
       {% endif %}
 
       <br>
-      {% if site.clustrmaps_id %}
-      <div style="width:100px; pointer-events: none;">
-      <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=043361&w=153&t=n&d={{ site.clustrmaps_id }}&co=ffffff&cmo=3eb7f0&ct=043361'></script>
+      {% if site.mapmyvisitors_id %}
+      <h2 style="margin: 40px 0 10px;">Visitors</h2>
+      <div class="visitor-globe" style="max-width: 300px;">
+      <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d={{ site.mapmyvisitors_id }}"></script>
       </div>
       {% endif %}
       

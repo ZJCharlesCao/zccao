@@ -27,9 +27,8 @@ avatar: /assets/img/zijian.jpg
 
 
 # Analytics
-# Please remove the following lines about analytics services if you fork my project. 
-# Otherwise, the analytics information of your website will be recorded to my ClustrMaps accounts.
-clustrmaps_id: HV0rAUdAxpfEQLOsVs0FcJTR2rKVI5sEQUZIDM-N_HY
+# Visitor globe from MapMyVisitors (cumulative visitor locations).
+mapmyvisitors_id: ezs8lzhQwh6FaF0hJk8CdQGagwaDWCztHfO0NP82J88
 
 # The following files will be removed from the generated website.
 exclude:
