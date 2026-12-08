@@ -6,7 +6,7 @@
 
   <p class="publication-note">For the most current list and citation counts, please see my Google Scholar profile.<br><sup>*</sup> Equal contribution.</p>
 
-  <h2>2026</h2>
+  <h2>Conference Papers</h2>
 
   <article class="publication-entry">
     <a class="publication-title" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b58f2XIAAAAJ&citation_for_view=b58f2XIAAAAJ:Tyk-4Ss8FVUC" target="_blank" rel="noopener">BubbleSplat: Forget Swollen LODs with Low-Redundancy, Inflation-Driven 3D Gaussian Streaming</a>
@@ -18,12 +18,6 @@
     <a class="publication-title" href="https://www.usenix.org/conference/nsdi26/presentation/gong" target="_blank" rel="noopener">Morphe: High-Fidelity Generative Video Streaming with Vision Foundation Model</a>
     <div>T. Gong<sup>*</sup>, <strong>Z. Cao<sup>*</sup></strong>, Z. Zhang<sup>*</sup>, J. Wu, X. Zhang, S. Cui, F. Wang</div>
     <div class="publication-venue">23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 2026)</div>
-  </article>
-
-  <article class="publication-entry">
-    <a class="publication-title" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b58f2XIAAAAJ&citation_for_view=b58f2XIAAAAJ:IjCSPb-OGe4C" target="_blank" rel="noopener">MobileSplat: Real-Time Streaming and Rendering of City-Scale 3D Scenes for Mobile Platforms</a>
-    <div>Z. Liang, J. Liu, D. Zhang, B. Li, <strong>Z. Cao</strong>, Y. Liu, F. Qian, F. Wang</div>
-    <div class="publication-venue">IEEE Transactions on Mobile Computing, 2026</div>
   </article>
 
   <article class="publication-entry">
@@ -44,18 +38,24 @@
     <div class="publication-venue">Proceedings of the AAAI Conference on Artificial Intelligence, vol. 40, no. 4, 2026</div>
   </article>
 
-  <h2>2025</h2>
+  <article class="publication-entry">
+    <a class="publication-title" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b58f2XIAAAAJ&citation_for_view=b58f2XIAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">SRBF-Gaussian: Streaming-optimized 3D Gaussian Splatting</a>
+    <div>D. Zhang, Z. Liang, <strong>Z. Cao</strong>, D. Wang, F. Wang</div>
+    <div class="publication-venue">IEEE Conference on Virtual Reality and 3D User Interfaces (VR), 2025</div>
+  </article>
+
+  <h2>Journal Papers</h2>
+
+  <article class="publication-entry">
+    <a class="publication-title" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b58f2XIAAAAJ&citation_for_view=b58f2XIAAAAJ:IjCSPb-OGe4C" target="_blank" rel="noopener">MobileSplat: Real-Time Streaming and Rendering of City-Scale 3D Scenes for Mobile Platforms</a>
+    <div>Z. Liang, J. Liu, D. Zhang, B. Li, <strong>Z. Cao</strong>, Y. Liu, F. Qian, F. Wang</div>
+    <div class="publication-venue">IEEE Transactions on Mobile Computing, 2026</div>
+  </article>
 
   <article class="publication-entry">
     <a class="publication-title" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b58f2XIAAAAJ&citation_for_view=b58f2XIAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">3DGStreaming: Spatial-Heterogeneity-Aware 3-D Gaussian Splatting Compression and Streaming</a>
     <div>D. Zhang, Z. Liang, <strong>Z. Cao</strong>, L. Wei, D. Wang, F. Wang</div>
     <div class="publication-venue">IEEE Internet of Things Journal, vol. 12, no. 20, 2025</div>
-  </article>
-
-  <article class="publication-entry">
-    <a class="publication-title" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b58f2XIAAAAJ&citation_for_view=b58f2XIAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">SRBF-Gaussian: Streaming-optimized 3D Gaussian Splatting</a>
-    <div>D. Zhang, Z. Liang, <strong>Z. Cao</strong>, D. Wang, F. Wang</div>
-    <div class="publication-venue">IEEE Conference on Virtual Reality and 3D User Interfaces (VR), 2025</div>
   </article>
 
   <article class="publication-entry">
