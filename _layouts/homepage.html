@@ -179,6 +179,18 @@
         {% endif %}
         <br>
 
+        {% if site.mapmyvisitors_id %}
+        <div class="visitor-globe">
+          <div class="visitor-globe-label">Visitors</div>
+          <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d={{ site.mapmyvisitors_id }}"></script>
+        </div>
+        <style>
+          .visitor-globe { width: 150px; margin: 18px auto 0; text-align: center; }
+          .visitor-globe-label { font-size: 0.78rem; color: #666; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 6px; }
+          .visitor-globe canvas, .visitor-globe img, .visitor-globe iframe { max-width: 150px !important; height: auto !important; }
+        </style>
+        {% endif %}
+
       </header>
       <section>
 
@@ -206,12 +218,7 @@
       {% endif %}
 
       <br>
-      {% if site.mapmyvisitors_id %}
-      <h2 style="margin: 40px 0 10px;">Visitors</h2>
-      <div class="visitor-globe" style="max-width: 300px;">
-      <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d={{ site.mapmyvisitors_id }}"></script>
-      </div>
-      {% endif %}
+
       
       </section>
       <footer>
