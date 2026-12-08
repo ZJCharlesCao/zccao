@@ -182,12 +182,15 @@
         {% if site.mapmyvisitors_id %}
         <div class="visitor-globe">
           <div class="visitor-globe-label">Visitors</div>
-          <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d={{ site.mapmyvisitors_id }}"></script>
+          <div class="visitor-globe-body">
+            <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d={{ site.mapmyvisitors_id }}"></script>
+          </div>
         </div>
         <style>
-          .visitor-globe { width: 150px; margin: 18px auto 0; text-align: center; }
+          /* MapMyVisitors renders a fixed 200px-wide, left-anchored globe; center it, then scale it down. */
+          .visitor-globe { margin: 18px auto 0; text-align: center; }
           .visitor-globe-label { font-size: 0.78rem; color: #666; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 6px; }
-          .visitor-globe canvas, .visitor-globe img, .visitor-globe iframe { max-width: 150px !important; height: auto !important; }
+          .visitor-globe-body { width: 200px; margin: 0 auto -65px; transform: scale(0.7); transform-origin: top center; text-align: left; }
         </style>
         {% endif %}
 
