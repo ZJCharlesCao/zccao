@@ -2,7 +2,11 @@
   {% if link.right %}
     <a class="normal right" href="{% if link.title == 'Publications' %}#publications{% else %}./{{ link.url }}{% endif %}">{{ link.title }}</a>
     {% else %}
+    {% if link.title == 'Home' %}
+    <a class="normal" href="#" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">{{ link.title }}</a>
+    {% else %}
     <a class="normal" href="./{{ link.url }}">{{ link.title }}</a>
+    {% endif %}
   {% endif %}
 {% endfor %}
 
